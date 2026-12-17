@@ -125,20 +125,20 @@ jobs:
       # Apply QCA DIY part 5
       # ============================================================
 
-      - name: Apply QCA diy-part5.sh
+      - name: Apply QCA diy-part7.sh
         working-directory: build/openwrt
         run: |
           set -e
 
-          DIY_SCRIPT="../../qca-all-in-one/nss/diy-part5.sh"
+          DIY_SCRIPT="../../qca-all-in-one/nss/diy-part7.sh"
 
-          echo "=== Check diy-part5.sh ==="
+          echo "=== Check diy-part7.sh ==="
           test -f "$DIY_SCRIPT"
 
           echo "=== Apply QCA plugin dependency integration ==="
           bash "$DIY_SCRIPT"
 
-          echo "=== diy-part5.sh completed ==="
+          echo "=== diy-part7.sh completed ==="
 
       # ============================================================
       # Apply MT7986-24.10 configuration
